@@ -1,4 +1,4 @@
-name: opdracht1
+name: opdracht2
 on: pull-request
 jobs:
   sys-info:
