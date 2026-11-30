@@ -1,0 +1,10 @@
+name: opdracht6
+on: 
+jobs:
+  img-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name:
+        uses:
+          with:
+        run:

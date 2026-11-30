@@ -8,7 +8,7 @@ permissions: # GITHUB_TOKEN
   contents: read
 
 jobs:
-  NPM_TESTER:
+  NPM_TESTER1:
     runs-on: ubuntu-latest
     steps:
 
