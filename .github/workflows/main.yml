@@ -2,7 +2,7 @@ name: GitHub Actions Demo
 run-name: info runner
 on: [push]
 jobs:
-  Explore-GitHub-Actions:
+  sys-info:
     runs-on: ubuntu-latest
     steps:
       - run: echo "user ${{ github.user }}"
