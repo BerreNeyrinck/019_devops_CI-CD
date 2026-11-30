@@ -13,7 +13,7 @@ jobs:
     steps:
 
     - name: Code ophalen
-      run: actions/checkout@v7
+      uses: actions/checkout@v7
 
     - name: node 24 installeren
       uses: actions/setup-node@v4
