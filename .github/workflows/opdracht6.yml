@@ -6,6 +6,7 @@ on:
   
 permissions: # GITHUB_TOKEN
   contents: read
+  Packages: write
 
 jobs:
   img-push:
