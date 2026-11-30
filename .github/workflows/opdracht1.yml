@@ -1,5 +1,4 @@
-name: GitHub Actions Demo
-run-name: info runner
+name: info runner
 on: push
 jobs:
   sys-info:
