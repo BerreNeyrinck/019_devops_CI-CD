@@ -1,14 +1,19 @@
 name: GitHub Actions Demo
 run-name: info runner
-on: [push]
+on: push
 jobs:
   sys-info:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "user ${{ github.user }}"
-      - run: ls
-      - run: uname -s
-      - run: echo ""
-      - run: |
-          ls ${{ github.workspace }}
-      - run: echo "🍏 This job's status is ${{ job.status }}."
+      - name: Hostname
+        run: hostname
+
+      - name: Gebruiker
+        run: whoami
+
+      - name: besturingssysteem
+        run: uname -s
+
+      - name: werkmap
+        run: ls -a
+      
