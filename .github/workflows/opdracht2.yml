@@ -1,5 +1,5 @@
 name: opdracht2
-on: pull-request
+on: pull_request
 jobs:
   sys-info:
     runs-on: ubuntu-latest
