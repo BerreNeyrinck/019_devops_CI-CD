@@ -1,5 +1,5 @@
 name: opdracht2
-on: pull_request
+on: pull_request_target
 jobs:
   NPM_TESTER:
     runs-on: ubuntu-latest
