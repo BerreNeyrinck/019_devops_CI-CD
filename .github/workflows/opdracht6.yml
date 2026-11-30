@@ -1,10 +1,35 @@
 name: opdracht6
 on: 
+  push: 
+    branches: [main]
+
+permissions: # GITHUB_TOKEN
+  contents: read
+
 jobs:
   img-push:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        node-version: ['22.x', '24.x', '26.x']
+        os: [ubuntu-latest]
+
     steps:
-      - name:
-        uses:
-          with:
-        run:
+    - name: Code ophalen
+      uses: actions/checkout@v7
+
+    - name: node 24 installeren
+      uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+
+    - name: tests uitvoeren 
+      run: node --test
+
+    - name: Build and publish "head" Docker image
+      uses: VaultVulp/gp-docker-action@1.6.0
+      with:
+        github-token: ${{ secrets.GITHUB_TOKEN }} # Provide GITHUB_TOKEN to login into the GitHub Packages
+        image-name: 019_Devops_CI-CD # Provide Docker image name
+        image-tag: head # Provide Docker image tag
