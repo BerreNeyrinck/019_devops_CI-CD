@@ -1,18 +1,3 @@
-name: ci
-on: 
-  push: 
-    branches: [main]
-  pull_request:
-
-permissions: # GITHUB_TOKEN
-  contents: read
-
-jobs:
-  NPM_TESTER1:
-    runs-on: ubuntu-latest
-
-
-
 name: Matrix build
 on: 
   push: 
