@@ -1,5 +1,5 @@
 name: GitHub Actions Demo
-run-name: ${{ github.actor }} is testing out GitHub Actions 🚀
+run-name: info runner
 on: [push]
 jobs:
   Explore-GitHub-Actions:
@@ -9,6 +9,6 @@ jobs:
       - run: ls
       - run: uname -s
       - run: echo ""
-        run: |
+      - run: |
           ls ${{ github.workspace }}
       - run: echo "🍏 This job's status is ${{ job.status }}."
