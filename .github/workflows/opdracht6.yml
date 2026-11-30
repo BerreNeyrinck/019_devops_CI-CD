@@ -2,7 +2,8 @@ name: opdracht6
 on: 
   push: 
     branches: [main]
-
+  pull_request:
+  
 permissions: # GITHUB_TOKEN
   contents: read
 
