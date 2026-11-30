@@ -1,7 +1,7 @@
 name: opdracht2
 on: pull_request
 jobs:
-  sys-info:
+  NPM_TESTER:
     runs-on: ubuntu-latest
     steps:
 
