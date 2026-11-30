@@ -6,9 +6,10 @@ on:
 
 permissions: # GITHUB_TOKEN
   contents: read
+
 jobs:
   matrix_test:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
