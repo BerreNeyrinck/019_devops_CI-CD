@@ -18,35 +18,7 @@ jobs:
     - name: node 24 installeren
       uses: actions/setup-node@v4
       with:
-        node-version: '22'
-
-    - name: tests uitvoeren 
-      run: node --test
-  NPM_TESTER2:
-    runs-on: ubuntu-latest
-    steps:
-
-    - name: Code ophalen
-      uses: actions/checkout@v7
-
-    - name: node 24 installeren
-      uses: actions/setup-node@v4
-      with:
         node-version: '24'
-
-    - name: tests uitvoeren 
-      run: node --test
-  NPM_TESTER3:
-    runs-on: ubuntu-latest
-    steps:
-
-    - name: Code ophalen
-      uses: actions/checkout@v7
-
-    - name: node 24 installeren
-      uses: actions/setup-node@v4
-      with:
-        node-version: '26'
 
     - name: tests uitvoeren 
       run: node --test
