@@ -1,5 +1,12 @@
-name: opdracht2
-on: pull_request_target
+name: ci
+on: 
+  push: 
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
 jobs:
   NPM_TESTER:
     runs-on: ubuntu-latest
